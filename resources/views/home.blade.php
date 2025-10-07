@@ -23,9 +23,10 @@
         @forelse($seminars as $seminar)
             <div class="seminar-card card m-3 p-3 shadow" data-type="{{ $seminar->jenis }}" style="width: 300px;">
                 @if($seminar->foto)
-                    <img src="{{ asset('storage/' . $seminar->foto) }}" 
-                         alt="{{ $seminar->judul }}" 
-                         class="seminar-image mb-3 rounded" 
+                    <img src="{{ asset('storage/' . $seminar->foto) }}">
+>
+                         alt="{{ $seminar->judul }}"
+                         class="seminar-image mb-3 rounded"
                          style="width:100%; height:180px; object-fit:cover;">
                 @endif
 
